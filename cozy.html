@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Cozy Corner</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="elastic-mesh.css">
+  <link rel="stylesheet" href="cozy.css">
+  <script src="text-effects.js" defer></script>
+  <script src="elastic-mesh.js" defer></script>
+</head>
+<body class="cozy-page">
+  <!-- Cute & cozy animated night sky background -->
+  <div class="cozy-bg" aria-hidden="true" data-no-effect>
+    <div class="cozy-orb cozy-orb--one"></div>
+    <div class="cozy-orb cozy-orb--two"></div>
+    <div class="cozy-orb cozy-orb--three"></div>
+
+    <svg class="cozy-moon" viewBox="0 0 100 100" fill="none">
+      <defs>
+        <linearGradient id="moonGrad" x1="20" y1="10" x2="80" y2="90" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#fef9c3" />
+          <stop offset="100%" stop-color="#fbcfe8" />
+        </linearGradient>
+      </defs>
+      <path d="M68 12A39 39 0 1 0 88 68 31 31 0 1 1 68 12Z" fill="url(#moonGrad)" />
+    </svg>
+
+    <div class="cozy-cloud cozy-cloud--one"></div>
+    <div class="cozy-cloud cozy-cloud--two"></div>
+    <div class="cozy-cloud cozy-cloud--three"></div>
+
+    <div id="cozy-particles"></div>
+  </div>
+
+  <!-- Replace the data-elastic-text values below with your own message anytime (\n starts a new line) -->
+  <main class="cozy-content">
+    <div
+      class="cozy-squish-title elastic-mesh"
+      data-no-effect
+      data-elastic-text="Please read, think\nand answer carefully..."
+      data-material="balloon"
+      data-color="#a78bfa"
+      data-inflate="1"
+      data-line-height="1.15"
+      data-stiffness="0.5"
+      data-wobble="0.65"
+      data-theme="dark"
+    >
+      <p class="elastic-mesh-fallback">Please read, think<br>and answer carefully...</p>
+    </div>
+
+    <div
+      class="cozy-squish-sub elastic-mesh"
+      data-no-effect
+      data-elastic-text="Last couple of months have been great here mainly\nbecause of you, hope you felt the same. the last couple\nof days I figured that I liked you from the start but\nbecause of certain things I didnt wanna say anything,\nas you were away I thought I should just ask,hope you\ngive me a chance to know you better, spend time\ntogether, have fun, take care and look after each other.\nI was waiting and waiting on the idea but figured as it\nis the end of the year and I think it is the right time\nnot to delay the thought further , I wanted to ask if\nyou feel the same... and wanna take you on a date"
+      data-material="jelly"
+      data-color="#ff9ffc"
+      data-font-weight="800"
+      data-inflate="0.55"
+      data-line-height="1.45"
+      data-width-fill="0.88"
+      data-height-fill="0.84"
+      data-stiffness="0.45"
+      data-wobble="0.7"
+      data-theme="dark"
+    >
+      <div class="cozy-end-heart" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <defs>
+            <linearGradient id="endHeartGrad" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ffd1dc" />
+              <stop offset="50%" stop-color="#ff9ffc" />
+              <stop offset="100%" stop-color="#f472b6" />
+            </linearGradient>
+          </defs>
+          <path d="M16 27.2C15.5 27.2 4.5 20.1 4.5 11.7 4.5 7.7 7.6 4.8 11.3 4.8c2.1 0 3.9 1 4.7 2.6.8-1.6 2.6-2.6 4.7-2.6 3.7 0 6.8 2.9 6.8 6.9 0 8.4-11 15.5-11.5 15.5Z" fill="url(#endHeartGrad)" />
+        </svg>
+      </div>
+      <p class="elastic-mesh-fallback">Last couple of months have been great here mainly<br>because of you, hope you felt the same. the last couple<br>of days I figured that I liked you from the start but<br>because of certain things I didnt wanna say anything,<br>as you were away I thought I should just ask,hope you<br>give me a chance to know you better, spend time<br>together, have fun, take care and look after each other.<br>I was waiting and waiting on the idea but figured as it<br>is the end of the year and I think it is the right time<br>not to delay the thought further , I wanted to ask if<br>you feel the same... and wanna take you on a date</p>
+    </div>
+
+    <p class="cozy-mobile-text">Last couple of months have been great here mainly because of you, hope you felt the same. the last couple of days I figured that I liked you from the start but because of certain things I didnt wanna say anything, as you were away I thought I should just ask,hope you give me a chance to know you better, spend time together, have fun, take care and look after each other. I was waiting and waiting on the idea but figured as it is the end of the year and I think it is the right time not to delay the thought further , I wanted to ask if you feel the same... and wanna take you on a date<span class="cozy-inline-heart" data-no-effect aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><defs><linearGradient id="inlineHeartGrad" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffd1dc" /><stop offset="50%" stop-color="#ff9ffc" /><stop offset="100%" stop-color="#f472b6" /></linearGradient></defs><path d="M16 27.2C15.5 27.2 4.5 20.1 4.5 11.7 4.5 7.7 7.6 4.8 11.3 4.8c2.1 0 3.9 1 4.7 2.6.8-1.6 2.6-2.6 4.7-2.6 3.7 0 6.8 2.9 6.8 6.9 0 8.4-11 15.5-11.5 15.5Z" fill="url(#inlineHeartGrad)" /></svg></span></p>
+
+    <p class="cozy-hint">Would be glad if its a yes...</p>
+  </main>
+
+  <a class="corner-btn corner-btn--left" href="index.html">← Back home</a>
+
+  <script>
+    // Populate twinkling stars and floating warm fireflies
+    (function populateCozySky() {
+      const container = document.getElementById('cozy-particles');
+      if (!container) return;
+
+      const starCount = 34;
+      for (let i = 0; i < starCount; i++) {
+        const star = document.createElement('div');
+        const isSparkle = i % 5 === 0;
+        star.className = isSparkle ? 'cozy-star cozy-star--sparkle' : 'cozy-star';
+        const size = isSparkle ? 8 + Math.random() * 8 : 2 + Math.random() * 3;
+        star.style.width = `${size.toFixed(1)}px`;
+        star.style.height = `${size.toFixed(1)}px`;
+        star.style.left = `${(Math.random() * 100).toFixed(2)}%`;
+        star.style.top = `${(Math.random() * 88).toFixed(2)}%`;
+        star.style.animationDuration = `${(2.8 + Math.random() * 4.2).toFixed(2)}s`;
+        star.style.animationDelay = `${(-Math.random() * 5).toFixed(2)}s`;
+        container.appendChild(star);
+      }
+
+      const fireflyCount = 16;
+      for (let i = 0; i < fireflyCount; i++) {
+        const fly = document.createElement('div');
+        fly.className = 'cozy-firefly';
+        const size = 6 + Math.random() * 10;
+        fly.style.width = `${size.toFixed(1)}px`;
+        fly.style.height = `${size.toFixed(1)}px`;
+        fly.style.left = `${(Math.random() * 100).toFixed(2)}%`;
+        fly.style.setProperty('--sway', `${((Math.random() - 0.5) * 90).toFixed(0)}px`);
+        fly.style.animationDuration = `${(11 + Math.random() * 12).toFixed(2)}s`;
+        fly.style.animationDelay = `${(-Math.random() * 20).toFixed(2)}s`;
+        container.appendChild(fly);
+      }
+    })();
+  </script>
+</body>
+</html>
